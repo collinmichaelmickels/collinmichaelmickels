@@ -45,7 +45,7 @@ Backed by Andreessen Horowitz (a16z), Thiel Capital, JAM Fund, SpaceCadet, Space
 
 ---
 
-### :tools: Languages
+### Languages
 
 | Domain | Tools & Frameworks |
 | :--- | :--- |
