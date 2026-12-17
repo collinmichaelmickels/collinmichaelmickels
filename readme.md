@@ -1,77 +1,92 @@
 # Collin Mickels
 
-`Artificial Intelligence` · `Complex Systems` · `Aerospace` · `Hardtech`
+**Founder [@Rollup](https://x.com/Rollup)**  
+Formerly [@NASAJPL](https://x.com/NASAJPL) · [@BLUEORIGIN](https://x.com/BLUEORIGIN) · [@VardaSpace](https://x.com/VardaSpace)
 
-Engineer, founder and early-stage technology investor based in Santa Barbara, California.
-
-[Website](https://collin.works/) / [X](https://x.com/collinmickels) / [Portfolio](https://collin.works/portfolio/) / [Writing](https://collin.works/articles/)
-
----
-
-## Currently — After Thought
-
-**Co-founder & COO** · [after-thought.ai](https://after-thought.ai/)
-
-An interdisciplinary research laboratory investigating computational foundations of intelligence beyond conventional approaches to neural network optimization.
-
-### Research direction
-
-- Abductive reasoning and autonomous hypothesis formation.
-- Computational cognitive science.
-- Novel concept formation from sparse observations.
-- Data-efficient causal reasoning.
-- Algorithmic discovery as an alternative to brute-force scaling.
-
-The central research objective is to formalize abduction computationally, enabling AI systems to develop new explanatory concepts rather than relying exclusively on knowledge acquired during training.
-
-Backed by **Susa Ventures**.
+Software engineering, spacecraft architecture and complex physical systems.
 
 ---
 
-## Engineering history
+## Engineering at the intersection of hardware and software
 
-| Organization | Domain | Period |
+Founder of Rollup, an engineering collaboration platform designed to accelerate the development of complex hardware by unifying traditionally fragmented engineering disciplines.
+
+Previously contributed to spacecraft systems, launch vehicle software, advanced avionics and mission architecture across commercial aerospace and NASA research programs.
+
+### Selected Engineering Contributions
+
+| Program | Organization | Technical Focus |
 | :--- | :--- | :--- |
-| After Thought | Artificial intelligence research | 2026–present |
-| Rollup | Collaborative engineering infrastructure | 2021–2025 |
-| Varda Space Industries | Spacecraft engineering | 2021 |
-| Blue Origin | Avionics, simulation & autonomy | 2019–2020 |
-| NASA JPL | Space systems & telecommunications | 2018–2019 |
-
-### Rollup — Founder & CEO
-
-Engineering infrastructure for the collaborative development of complex physical systems. Bringing mechanical, electrical and software engineering workflows into a unified environment.
-
-**$5.6M raised. Subsequently acquired.**
-
-Backers included Andreessen Horowitz (a16z), Thiel Capital, JAM Fund, SpaceCadet and Space VC.
-
-### Selected aerospace work
-
-- **Mars Sample Return** — systems engineering and interface documentation at NASA JPL.
-- **New Glenn** — safety-critical control software at Blue Origin.
-- **Spacecraft qualification** — engineering trade studies and qualification testing plans at Varda Space Industries.
-- **Integrated Modeling Environment** — spacecraft telemetry subsystem development at NASA JPL.
+| Mars Sample Return | NASA JPL | Mars Ascent Vehicle interfaces & systems architecture |
+| New Glenn | Blue Origin | Safety-critical embedded software |
+| System Autonomy | Blue Origin | Vehicle health monitoring & simulation |
+| Integrated Modeling Environment | NASA JPL | Spacecraft telecommunications & concurrent engineering |
+| Spacecraft Development | Varda Space | Engineering trade studies & qualification testing |
+| Rollup | Founder | Collaborative engineering infrastructure |
 
 ---
 
-## Beyond software
+## Rollup
 
-Early-stage involvement in companies developing technology for the physical world.
+**2021–2025 · Founded & Acquired**
 
-| Company | Technology | Involvement |
-| :--- | :--- | :--- |
-| [Neros Technologies](https://www.neros.tech/) | Next-generation unmanned aircraft | Founding advisor |
-| [Standard Subsea](https://www.standardsubsea.com/) | Autonomous underwater systems | Founding advisor |
-| [Rollup](https://rollup.ai/) | Complex hardware engineering | Founder |
+A unified engineering environment for the development of complex physical systems, spanning the entire hardware development lifecycle.
 
-## Selected writing
+- Model-based systems engineering
+- Interdisciplinary engineering collaboration
+- Integrated simulation and analysis
+- Requirements management
+- CAD visualization and design review
+- Technical documentation and system traceability
 
-- [Why Professional Generative AI Needs Structured Representations](https://collin.works/articles/professional-ai-representations/)
-- [Being Early Is Not Enough](https://collin.works/articles/being-early/)
-- [The Root of the Worst Decisions](https://collin.works/articles/the-root-of-mistakes/)
-- [Startups I'm Bullish On](https://collin.works/articles/startups-im-bullish-on/)
+**$5.6M in venture funding.**
+
+Backed by Andreessen Horowitz (a16z), Thiel Capital, JAM Fund, SpaceCadet, SpaceVC and 640 Oxford Partners.
 
 ---
 
-*Public career and research profile. Unofficial and independently compiled.*
+### :tools: Languages
+
+| Domain | Tools & Frameworks |
+| :--- | :--- |
+| **Systems Programming** | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Ada SPARK](https://img.shields.io/badge/-Ada%20SPARK-023047?style=flat-square) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) |
+| **Scientific Computing** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=flat-square&logo=julia&logoColor=white) ![Mathematica](https://img.shields.io/badge/-Mathematica-DD1100?style=flat-square&logo=wolframmathematica&logoColor=white) |
+| **Simulation & Control** | ![MATLAB](https://img.shields.io/badge/-MATLAB-E16737?style=flat-square) ![Simulink](https://img.shields.io/badge/-Simulink-0076A8?style=flat-square) ![LabVIEW](https://img.shields.io/badge/-LabVIEW-FFDB00?style=flat-square&logo=labview&logoColor=black) |
+| **Hardware Engineering** | ![CATIA](https://img.shields.io/badge/-CATIA-005386?style=flat-square) ![AutoCAD](https://img.shields.io/badge/-AutoCAD-E51050?style=flat-square&logo=autocad&logoColor=white) ![VHDL](https://img.shields.io/badge/-VHDL-545454?style=flat-square) ![SysML](https://img.shields.io/badge/-SysML-374151?style=flat-square) |
+| **Software Infrastructure** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Application Development** | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white) |
+
+---
+
+## Technical Background
+
+- Spacecraft telecommunications and avionics
+- Embedded and safety-critical software
+- Autonomous systems and control theory
+- Rocket propulsion instrumentation
+- Model-based systems engineering (MBSE)
+- Electrical systems and PCB development
+- Hardware qualification and verification
+- Engineering simulation and system optimization
+
+## Research & Publications
+
+**Project Atlas — A Mobile, Trailer-Mounted, Rocket Engine Test Stand**  
+AIAA SciTech Forum, San Diego, 2019.
+
+## Beyond Engineering
+
+Founding advisor to:
+
+- [Neros Technologies](https://www.neros.tech/) — Next-generation unmanned aircraft.
+- [Standard Subsea](https://www.standardsubsea.com/) — Autonomous underwater systems.
+
+## Links
+
+[Website](https://collin.works/) · [X](https://x.com/collinmickels) · [GitHub](https://github.com/collinmichaelmickels) · [Portfolio](https://collin.works/portfolio/) · [Rollup](https://rollup.ai/)
+
+---
+
+*From spacecraft architecture to the infrastructure that enables engineers to build it.*
+
+<sub>Unofficial technical profile compiled from publicly available career information and engineering records.</sub>
