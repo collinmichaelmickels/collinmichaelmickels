@@ -58,22 +58,6 @@ Backed by Andreessen Horowitz (a16z), Thiel Capital, JAM Fund, SpaceCadet, Space
 
 ---
 
-## Technical Background
-
-- Spacecraft telecommunications and avionics
-- Embedded and safety-critical software
-- Autonomous systems and control theory
-- Rocket propulsion instrumentation
-- Model-based systems engineering (MBSE)
-- Electrical systems and PCB development
-- Hardware qualification and verification
-- Engineering simulation and system optimization
-
-## Research & Publications
-
-**Project Atlas — A Mobile, Trailer-Mounted, Rocket Engine Test Stand**  
-AIAA SciTech Forum, San Diego, 2019.
-
 ## Beyond Engineering
 
 Founding advisor to:
@@ -87,6 +71,3 @@ Founding advisor to:
 
 ---
 
-*From spacecraft architecture to the infrastructure that enables engineers to build it.*
-
-<sub>Unofficial technical profile compiled from publicly available career information and engineering records.</sub>
